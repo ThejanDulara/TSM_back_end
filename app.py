@@ -47,6 +47,7 @@ def create_app():
             "https://www.thirdshiftmedia.agency",
             "https://copt.thirdshiftmedia.agency",
             "https://opt.thirdshiftmedia.agency",
+            "https://optr.thirdshiftmedia.agency",
             "https://tmrp.thirdshiftmedia.agency",
             "https://mo.thirdshiftmedia.agency",
             "https://mmmr.thirdshiftmedia.agency",
